@@ -2,5 +2,49 @@
 highy1/highy1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-<h1 style="color: blue;">Hello, my name is <span style="color: purple;">Francisco Gimenez</span></h1>
-<p>Im currently pursuing a Computer Science bachelor's degree in USP</p>
+<h1>Hi there, I'm Francisco Gimenez! 👋</h1>
+
+Computer Science Student at the University of São Paulo (USP)
+
+I'm a Computer Science undergraduate passionate about technology, programming, and problem-solving. I'm constantly expanding my knowledge of computer science and software development through academic and personal projects.
+
+<h2>👨‍💻 About Me</h2>
+
+<ul>
+<li>🎓 Computer Science student at the University of São Paulo (USP).</li>
+
+<li>📍 Based in Ribeirão Preto, São Paulo, Brazil.</li>
+
+<li>📚 Always learning and improving my programming skills.</li>
+
+<li>🌎 Native Portuguese speaker and fluent in English.</li>
+
+</ul>
+
+## 💻 Programming Languages
+
+<ul>
+  <li>
+    C++ &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="25" height="25" align="center">
+  </li>
+  <li>
+    Java &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="25" height="25" align="center">
+  </li>
+</ul>
+
+
+
+
+<h2>🚀 Areas of Interest</h2>
+
+<ul>
+<li>Software Development</li>
+
+<li>Object-Oriented Programming</li>
+
+<li>Machine Learning</li>
+
+<li>Problem Solving</li>
+</ul>
