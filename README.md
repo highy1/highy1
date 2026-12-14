@@ -2,7 +2,7 @@
 highy1/highy1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-<h1>Hi there, I'm Francisco Gimenez! 👋</h1>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20S%C3%A3o%20Paulo&descSize=17&descAlignY=56)
 
 Computer Science Student at the University of São Paulo (USP)
 
