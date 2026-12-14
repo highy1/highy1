@@ -34,7 +34,11 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
   </li>
 </ul>
 
+## 🌐 My Environment
 
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge)
 
 
 <h2>🚀 Areas of Interest</h2>
