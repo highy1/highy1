@@ -4,6 +4,8 @@ You can click the Preview link to take a look at your changes.
 --->
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20S%C3%A3o%20Paulo&descSize=17&descAlignY=56)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=1011A4&background=77AAFF00&width=435&separator=%3C&lines=Welcome+to+my+profile!%3CSeja+bem-vindo+ao+meu+perfil!+;%29)](https://git.io/typing-svg)
+
 <p>
 Computer Science Student at the University of São Paulo (USP) &nbsp;
   <img src="https://www.ime.usp.br/media/identidade_visual/imagens/USP/SVG/usp-logo-azul.svg" width="80" alt="USP" align="center">
@@ -26,16 +28,7 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 
 <h2>💻 Programming Languages</h2>
 
-<ul>
-  <li>
-    C++ &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="25" height="25" align="center">
-  </li>
-  <li>
-    Java &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="25" height="25" align="center">
-  </li>
-</ul>
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py)](https://skillicons.dev)
 
 <h2>🌐 My Environment</h2>
 
