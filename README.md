@@ -89,7 +89,7 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
   <img src="https://img.shields.io/badge/email-blue?style=for-the-badge&logo=gmail" alt="email">
 </a>
 
-<a href="https://discord.com/users/highonmel">
+<a href="https://discord.com/users/468948235570905088">
   <img src="https://img.shields.io/badge/discord-blue?style=for-the-badge&logo=discord&logoColor=white" alt="discord">
 </a>
 
