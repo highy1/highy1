@@ -2,9 +2,11 @@
 highy1/highy1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20S%C3%A3o%20Paulo&descSize=17&descAlignY=56)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20São%20Paulo&descSize=17&descAlignY=56" alt="Header">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=1011A4&background=77AAFF00&width=435&separator=%3C&lines=Welcome+to+my+profile!%3CSeja+bem-vindo+ao+meu+perfil!+;%29)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=24&color=147FCC&center=true&vCenter=true&width=600&lines=Welcome+to+my+profile!;Seja+bem-vindo+ao+meu+perfil!" alt="Typing SVG">
+</p>
 
 <p>
 Computer Science Student at the University of São Paulo (USP) &nbsp;
@@ -39,6 +41,17 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-147FCC?style=for-the-badge&logo=windows&logoColor=white)
 
+<h2>📂 Featured Projects</h2>
+
+- [Sorting Algorithms Analysis](https://github.com/highy1/analise-algoritmos-ordenacao-cpp)
+  — Experimental performance analysis of seven sorting algorithms in C++.
+
+- [Game Library — Binary Search Tree](https://github.com/highy1/Projeto-Steam-ABB)
+  — Digital game management system using binary search trees.
+
+- [Game Library — Hash Table](https://github.com/highy1/Projeto_Steam_Hash_Encadeado)
+  — Digital game management system using chained hash tables.
+
 
 
 <h2>🚀 Areas of Interest</h2>
@@ -53,6 +66,8 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 <li>Problem Solving</li>
 
 <li>Mathematics</li>
+
+<li>Data Structure & Algorithms</li>
 </ul>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=300&color=24496D&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=100&section=footer" alt="Footer">
