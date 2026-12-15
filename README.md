@@ -43,15 +43,28 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 
 <h2>📂 Featured Projects</h2>
 
-- [Sorting Algorithms Analysis](https://github.com/highy1/analise-algoritmos-ordenacao-cpp)
-  — Experimental performance analysis of seven sorting algorithms in C++.
+<ul>
+  <li>
+    <a href="https://github.com/highy1/analise-algoritmos-ordenacao-cpp">
+      <img align="center" src="https://img.shields.io/badge/Sorting_Algorithms_Analysis-blue?style=for-the-badge" alt="Badge">
+    </a>
+    — Experimental performance analysis of seven sorting algorithms in C++.
+  </li>
 
-- [Game Library — Binary Search Tree](https://github.com/highy1/Projeto-Steam-ABB)
-  — Digital game management system using binary search trees.
+  <li>
+    <a href="https://github.com/highy1/Projeto-Steam-ABB">
+     <img src="https://img.shields.io/badge/Game_Library_--_Binary_Tree-blue?style=for-the-badge" alt="badge" align="center">
+    </a>
+      — Digital game management system using binary search trees.
+  </li>
 
-- [Game Library — Hash Table](https://github.com/highy1/Projeto_Steam_Hash_Encadeado)
-  — Digital game management system using chained hash tables.
-
+  <li>
+    <a href="https://github.com/highy1/Projeto_Steam_Hash_Encadeado">
+      <img src="https://img.shields.io/badge/Game_Library_--_Hash_Table-blue?style=for-the-badge" alt="badge" align="center">
+    </a>
+      — Digital game management system using chained hash tables.
+  </li>
+</ul>
 
 
 <h2>🚀 Areas of Interest</h2>
