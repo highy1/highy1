@@ -21,7 +21,7 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 
 </ul>
 
-## 💻 Programming Languages
+<h2>💻 Programming Languages</h2>
 
 <ul>
   <li>
@@ -34,7 +34,7 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
   </li>
 </ul>
 
-## 🌐 My Environment
+<h2>🌐 My Environment</h2>
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
