@@ -4,7 +4,10 @@ You can click the Preview link to take a look at your changes.
 --->
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20S%C3%A3o%20Paulo&descSize=17&descAlignY=56)
 
-Computer Science Student at the University of São Paulo (USP)
+<p>
+Computer Science Student at the University of São Paulo (USP) 
+</p>
+<img src="brasao-usp-universidade-de-sao-paulo-logo.webp" alt="logo usp" width="100px">
 
 I'm a Computer Science undergraduate passionate about technology, programming, and problem-solving. I'm constantly expanding my knowledge of computer science and software development through academic and personal projects.
 
