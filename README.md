@@ -28,13 +28,17 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 
 <h2>💻 Programming Languages</h2>
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,cpp,java)](https://skillicons.dev)
 
-<h2>🌐 My Environment</h2>
+<h2>🔨 Development Tools</h2>
+
+[![My Skills](https://skillicons.dev/icons?i=vscode,idea,git,github,visualstudio)](https://skillicons.dev)
+
+<h2>🌐 Operating Systems</h2>
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-147FCC?style=for-the-badge&logo=windows&logoColor=white)
+
 
 
 <h2>🚀 Areas of Interest</h2>
@@ -47,4 +51,8 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 <li>Machine Learning</li>
 
 <li>Problem Solving</li>
+
+<li>Mathematics</li>
 </ul>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=300&color=24496D&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
