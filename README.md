@@ -83,4 +83,14 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 <li>Data Structure & Algorithms</li>
 </ul>
 
+<h2> Contact me</h2>
+
+<a href="mailto:francisco.ggimenez@gmail.com">
+  <img src="https://img.shields.io/badge/email-blue?style=for-the-badge&logo=gmail" alt="email">
+</a>
+
+<a href="discord.com/users/highonmel">
+  <img src="https://img.shields.io/badge/discord-blue?style=for-the-badge&logo=discord&logoColor=white" alt="discord">
+</a>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=100&section=footer" alt="Footer">
