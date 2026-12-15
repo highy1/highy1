@@ -90,7 +90,7 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
 </a>
 
 <a href="https://discord.com/users/468948235570905088">
-  <img src="https://img.shields.io/badge/discord-blue?style=for-the-badge&logo=discord&logoColor=white" alt="discord">
+  <img src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord">
 </a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=100&section=footer" alt="Footer">
