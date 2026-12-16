@@ -5,7 +5,7 @@ You can click the Preview link to take a look at your changes.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=210&section=header&text=Francisco%20Gimenez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20University%20of%20São%20Paulo&descSize=17&descAlignY=56" alt="Header">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=24&color=147FCC&center=true&vCenter=true&width=600&lines=Welcome+to+my+profile!;Seja+bem-vindo+ao+meu+perfil!" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&width=435&lines=Welcome+to+my+profile!;Bem-vindo+ao+meu+perfil!;Mathematics+%E2%88%A9+Computer+Science;lim%28t+%E2%86%92+%E2%88%9E%29+Knowledge%28t%29+%3D+%E2%88%9E;%E2%88%91+Daily+progress+%3D+Excellence" alt="Typing SVG">
 </p>
 
 <p>
