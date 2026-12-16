@@ -93,4 +93,8 @@ I'm a Computer Science undergraduate passionate about technology, programming, a
   <img src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord">
 </a>
 
+<a href="https://www.linkedin.com/in/franciscoggimenez/">
+  <img src="https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=INSPIRE&logoColor=white" alt="linkedin">
+</a>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:27496D&height=100&section=footer" alt="Footer">
